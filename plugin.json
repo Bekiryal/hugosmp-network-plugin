@@ -1,0 +1,11 @@
+{
+  "id": "network-manager",
+  "name": "Network Manager",
+  "description": "Lokale Verwaltung von WireGuard- und OpenVPN-Tunneln",
+  "category": "NETWORK",
+  "version": "1.2.0",
+  "apiVersion": 1,
+  "entry": "src/index.js",
+  "capabilities": ["network.manage"],
+  "dependencies": {}
+}
